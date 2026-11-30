@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-27",
-  "fetched_at": "2026-11-27T22:39:27.411Z",
-  "ny_date": "2026-11-27",
+  "date": "2026-11-30",
+  "fetched_at": "2026-11-30T14:20:21.856Z",
+  "ny_date": "2026-11-30",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-11-27 -- 2 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-11-30 -- 11 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
@@ -11,19 +11,79 @@
     },
     {
       "room": "Security Council",
-      "meetings": []
+      "meetings": [
+        {
+          "time": "10:00 AM",
+          "title": "Security Council -- 10279th meeting",
+          "agenda": [],
+          "id": "fee015b8-3888-4ced-8fbb-a441dbc7b3e7",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "Followed By",
+          "title": "Security Council -- Consultations of the whole",
+          "agenda": [],
+          "id": "a76ae132-9e2a-4f32-aa38-7aee455f69b1",
+          "isConsultation": true,
+          "origOrder": 1
+        },
+        {
+          "time": "Followed By",
+          "title": "Security Council -- 10280th meeting",
+          "agenda": [],
+          "id": "21581569-0bba-4516-bf12-0db65e9517c7",
+          "isConsultation": false,
+          "origOrder": 2
+        }
+      ]
     },
     {
       "room": "Trusteeship Council",
-      "meetings": []
+      "meetings": [
+        {
+          "time": "4:30 PM",
+          "title": "Security Council -- Briefing to non-Council members",
+          "agenda": [],
+          "id": "c5e6144d-5e50-408c-bdb8-c19b8217b476",
+          "isConsultation": false,
+          "origOrder": 3
+        }
+      ]
     },
     {
       "room": "Economic and Social Council",
-      "meetings": []
+      "meetings": [
+        {
+          "time": "10:00 AM",
+          "title": "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 1st plenary meeting",
+          "agenda": [],
+          "id": "c697bb2a-0aa5-424c-ae5c-a8fdd2a46507",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "3:00 PM",
+          "title": "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 2nd plenary meeting",
+          "agenda": [],
+          "id": "ff22bbed-f553-442b-a0cb-aae7d8645ab0",
+          "isConsultation": false,
+          "origOrder": 1
+        }
+      ]
     }
   ],
   "meetings": [
-    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (to be held remotely without physical presence)",
-    "Security Council Committee established pursuant to resolution 1591 (2005) concerning the Sudan -- Informal consultations"
+    "Security Council -- 10279th meeting",
+    "Security Council -- Consultations of the whole",
+    "Security Council -- 10280th meeting",
+    "Security Council -- Briefing to non-Council members",
+    "Fifth Committee, Eighty-first session -- 13th plenary meeting",
+    "Fifth Committee, Eighty-first session -- Informal consultations",
+    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
+    "Ad Hoc Working Group on Mandate Implementation Review -- Meeting",
+    "Working Group of Experts on People of African Descent, Thirty-ninth session -- Meeting",
+    "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 1st plenary meeting",
+    "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 2nd plenary meeting"
   ]
 }
