@@ -1,9 +1,9 @@
 {
   "date": "2026-11-30",
-  "fetched_at": "2026-11-30T14:20:21.856Z",
+  "fetched_at": "2026-12-01T01:41:38.201Z",
   "ny_date": "2026-11-30",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-11-30 -- 11 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-11-30 -- 10 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
@@ -21,20 +21,12 @@
           "origOrder": 0
         },
         {
-          "time": "Followed By",
-          "title": "Security Council -- Consultations of the whole",
-          "agenda": [],
-          "id": "a76ae132-9e2a-4f32-aa38-7aee455f69b1",
-          "isConsultation": true,
-          "origOrder": 1
-        },
-        {
-          "time": "Followed By",
+          "time": "4:30 PM",
           "title": "Security Council -- 10280th meeting",
           "agenda": [],
-          "id": "21581569-0bba-4516-bf12-0db65e9517c7",
+          "id": "dae170c6-6abe-415c-85c5-38456979c6cb",
           "isConsultation": false,
-          "origOrder": 2
+          "origOrder": 3
         }
       ]
     },
@@ -42,12 +34,12 @@
       "room": "Trusteeship Council",
       "meetings": [
         {
-          "time": "4:30 PM",
+          "time": "5:00 PM",
           "title": "Security Council -- Briefing to non-Council members",
           "agenda": [],
           "id": "c5e6144d-5e50-408c-bdb8-c19b8217b476",
           "isConsultation": false,
-          "origOrder": 3
+          "origOrder": 4
         }
       ]
     },
@@ -75,7 +67,6 @@
   ],
   "meetings": [
     "Security Council -- 10279th meeting",
-    "Security Council -- Consultations of the whole",
     "Security Council -- 10280th meeting",
     "Security Council -- Briefing to non-Council members",
     "Fifth Committee, Eighty-first session -- 13th plenary meeting",
