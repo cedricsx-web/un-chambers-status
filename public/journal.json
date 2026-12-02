@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-01",
-  "fetched_at": "2026-12-01T14:46:09.839Z",
-  "ny_date": "2026-12-01",
+  "date": "2026-12-02",
+  "fetched_at": "2026-12-02T10:37:00.072Z",
+  "ny_date": "2026-12-02",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-01 -- 10 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-02 -- 9 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "43rd plenary meeting",
+          "title": "45th plenary meeting",
           "agenda": [],
-          "id": "6a2c59c5-2e9c-4815-b70a-b84f7229f846",
+          "id": "349a4f03-ee2e-4b18-b893-1b53972e3666",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -22,18 +22,18 @@
       "room": "Security Council",
       "meetings": [
         {
-          "time": "11:30 AM",
-          "title": "Consultations of the whole [Closed]",
+          "time": "10:00 AM",
+          "title": "10281st meeting",
           "agenda": [],
-          "id": "8c760f38-c049-4200-b7f7-777ccfab3102",
+          "id": "9d674cca-d9e6-4b54-91a2-b810c3e150b8",
           "isConsultation": false,
           "origOrder": 0
         },
         {
-          "time": "3:00 PM",
-          "title": "Briefing to non-Council members",
+          "time": "Followed By",
+          "title": "Consultations of the whole [Closed]",
           "agenda": [],
-          "id": "2dc0f212-8146-424e-96b6-e247def7cc1c",
+          "id": "01a23335-d2a2-798c-95ae-48fc0b156f91",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -49,15 +49,14 @@
     }
   ],
   "meetings": [
-    "General Assembly, Eighty-first session -- Informal consultations on Beyond GDP",
     "Fifth Committee, Eighty-first session -- Informal consultations",
-    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
+    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (to be held via video-teleconference)",
     "Working Group of Experts on People of African Descent, Thirty-ninth session -- Meeting",
-    "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 3rd plenary meeting",
-    "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 4th plenary meeting",
-    "General Assembly -- 43rd plenary meeting",
+    "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 5th plenary meeting",
+    "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 6th plenary meeting",
+    "General Assembly -- 45th plenary meeting",
+    "Security Council -- 10281st meeting",
     "Security Council -- Consultations of the whole [Closed]",
-    "Security Council -- Briefing to non-Council members",
-    "Group of 77 -- Meeting on Third Committee and related matters"
+    "Department of Economic and Social Affairs (DESA) -- Virtual briefing for Member States by the Co-Chairs of the Independent Expert Advisory Panel for the Multidimensional Vulnerability Index (MVI) and the Department of Economic and Social Affairs (DESA) (organized by the Department of Economic and Social Affairs (DESA))"
   ]
 }
