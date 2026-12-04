@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-03",
-  "fetched_at": "2026-12-03T16:30:22.447Z",
-  "ny_date": "2026-12-03",
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-04T14:01:41.125Z",
+  "ny_date": "2026-12-04",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-03 -- 11 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-04 -- 12 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "46th plenary meeting",
+          "title": "General Assembly, Eighty-first session -- Informal meeting of the plenary to commemorate and promote the International Day against Unilateral Coercive Measures",
           "agenda": [],
-          "id": "16f8943a-552d-423f-992f-e533aa7ed5b4",
+          "id": "c2c80179-c940-4cf4-baf7-af8844f70fb5",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -20,25 +20,16 @@
     },
     {
       "room": "Security Council",
-      "meetings": [
-        {
-          "time": "10:00 AM",
-          "title": "10282nd meeting",
-          "agenda": [],
-          "id": "3c210f2c-8da3-41b3-8062-a5b220e1e55b",
-          "isConsultation": false,
-          "origOrder": 0
-        }
-      ]
+      "meetings": []
     },
     {
       "room": "Trusteeship Council",
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "Department of Economic and Social Affairs, Global Disability Fund -- Event entitled “The Convention on the Rights of Persons with Disabilities (CRPD) at 20: Building on Progress, Advancing the Future” (on the occasion of the International Day of Persons with Disabilities) (organized by the Department of Economic and Social Affairs in collaboration with the Global Disability Fund)",
+          "title": "United Nations Volunteers, Permanent Mission of France, Permanent Mission of Kazakhstan, Permanent Mission of Zambia -- Closing event for the International Year of Volunteers for Sustainable Development 2026 (organized by United Nations Volunteers in collaboration with the Permanent Missions of France, Kazakhstan and Zambia)",
           "agenda": [],
-          "id": "3f20d364-6257-43f6-a72d-44b52d46dacb",
+          "id": "acdbca8d-c2e7-4110-b7b5-ec91b45b07a4",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -46,20 +37,38 @@
     },
     {
       "room": "Economic and Social Council",
-      "meetings": []
+      "meetings": [
+        {
+          "time": "10:00 AM",
+          "title": "Peacebuilding Commission -- Ambassadorial-level meeting on the anniversary of the 2025 review of the peacebuilding architecture",
+          "agenda": [],
+          "id": "fe22fab5-a8e5-423a-955a-8dfabf034dd0",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "3:00 PM",
+          "title": "Commission for Social Development, Sixty-fifth session -- Informal briefing",
+          "agenda": [],
+          "id": "46df6ce4-0552-4db2-9197-18fc4a7e7bbb",
+          "isConsultation": false,
+          "origOrder": 0
+        }
+      ]
     }
   ],
   "meetings": [
-    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
-    "Working Group of Experts on People of African Descent, Thirty-ninth session -- Meeting",
-    "Military Staff Committee -- 2164th meeting (also with virtual participation)",
-    "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 7th plenary meeting",
-    "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 8th plenary meeting",
-    "General Assembly -- 46th plenary meeting",
-    "Security Council -- 10282nd meeting",
-    "General Assembly -- Informal consultations on the draft resolution entitled “Graduation of the Lao People’s Democratic Republic from the least developed country category” (under agenda item 9) (convened by the delegation of Qatar)",
-    "Department of Economic and Social Affairs, Global Disability Fund -- Event entitled “The Convention on the Rights of Persons with Disabilities (CRPD) at 20: Building on Progress, Advancing the Future” (on the occasion of the International Day of Persons with Disabilities) (organized by the Department of Economic and Social Affairs in collaboration with the Global Disability Fund)",
-    "Permanent Mission of Thailand, Food and Agriculture Organization of the United Nations (FAO) -- Commemoration of World Soil Day (5 December) (co-organized by the Permanent Mission of Thailand and the Food and Agriculture Organization of the United Nations (FAO))",
-    "Permanent Mission of Tajikistan, Permanent Mission of Switzerland, United Nations Educational, Scientific and Cultural Organization (UNESCO), World Meteorological Organization (WMO), International Union for Conservation of Nature and Natural Resources (IUCN) -- Meeting of the Group of Friends of Glaciers entitled “International Year of Glaciers’ Preservation: A Year of Actions” (organized by the Permanent Mission of Tajikistan, in collaboration with the Permanent Mission of Switzerland, the United Nations Educational, Scientific and Cultural Organization (UNESCO), the World Meteorological Organization (WMO) and the International Union for Conservation of Nature and Natural Resources (IUCN))"
+    "General Assembly, Eighty-first session -- Informal meeting of the plenary to commemorate and promote the International Day against Unilateral Coercive Measures",
+    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (to be held via video-teleconference)",
+    "Peacebuilding Commission -- Ambassadorial-level meeting on the anniversary of the 2025 review of the peacebuilding architecture",
+    "Security Council Committee established pursuant to resolution 1533 (2004) concerning the Democratic Republic of the Congo -- Informal consultations",
+    "Security Council Committee established pursuant to resolution 2206 (2015) concerning South Sudan -- Informal consultations",
+    "Commission for Social Development, Sixty-fifth session -- Informal briefing",
+    "Commission on the Status of Women, Seventy-first session -- Briefing to Member States on the seventy-first session of the Commission",
+    "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 9th plenary meeting",
+    "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 10th plenary meeting",
+    "Permanent Mission of Tajikistan, Permanent Mission of Thailand -- Meeting of the Group of Friends of Water on key water developments in 2025 and priorities for collective action in 2026 (co-organized by the Permanent Missions of Tajikistan and Thailand)",
+    "United Nations Office on Drugs and Crime (UNODC) -- Presentation of the United Nations Office on Drugs and Crime Global Report on Trafficking in Persons 2026 (organized by the United Nations Office on Drugs and Crime (UNODC))",
+    "United Nations Volunteers, Permanent Mission of France, Permanent Mission of Kazakhstan, Permanent Mission of Zambia -- Closing event for the International Year of Volunteers for Sustainable Development 2026 (organized by United Nations Volunteers in collaboration with the Permanent Missions of France, Kazakhstan and Zambia)"
   ]
 }
