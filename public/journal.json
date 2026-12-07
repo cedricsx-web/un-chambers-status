@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-04",
-  "fetched_at": "2026-12-04T21:58:15.389Z",
-  "ny_date": "2026-12-04",
+  "date": "2026-12-07",
+  "fetched_at": "2026-12-07T14:28:41.308Z",
+  "ny_date": "2026-12-07",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-04 -- 11 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-07 -- 6 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "General Assembly, Eighty-first session -- Informal meeting of the plenary to commemorate and promote the International Day against Unilateral Coercive Measures",
+          "title": "47th plenary meeting",
           "agenda": [],
-          "id": "c2c80179-c940-4cf4-baf7-af8844f70fb5",
+          "id": "de400e39-a242-4b89-b53c-25491bb671bb",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -20,54 +20,48 @@
     },
     {
       "room": "Security Council",
-      "meetings": []
-    },
-    {
-      "room": "Trusteeship Council",
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "United Nations Volunteers, Permanent Mission of France, Permanent Mission of Kazakhstan, Permanent Mission of Zambia -- Closing event for the International Year of Volunteers for Sustainable Development 2026 (organized by United Nations Volunteers in collaboration with the Permanent Missions of France, Kazakhstan and Zambia)",
+          "title": "10283rd meeting",
           "agenda": [],
-          "id": "acdbca8d-c2e7-4110-b7b5-ec91b45b07a4",
+          "id": "d3d54324-2fee-45ba-8d8e-ded281ed833b",
           "isConsultation": false,
           "origOrder": 0
-        }
-      ]
-    },
-    {
-      "room": "Economic and Social Council",
-      "meetings": [
+        },
         {
-          "time": "10:00 AM",
-          "title": "Peacebuilding Commission -- Ambassadorial-level meeting on the anniversary of the 2025 review of the peacebuilding architecture",
+          "time": "Followed By",
+          "title": "10284th meeting",
           "agenda": [],
-          "id": "fe22fab5-a8e5-423a-955a-8dfabf034dd0",
+          "id": "16bc6962-1782-4bdc-b0b6-c7daddcece25",
           "isConsultation": false,
           "origOrder": 0
         },
         {
           "time": "3:00 PM",
-          "title": "Commission for Social Development, Sixty-fifth session -- Informal briefing",
+          "title": "10285th meeting",
           "agenda": [],
-          "id": "46df6ce4-0552-4db2-9197-18fc4a7e7bbb",
+          "id": "93052e1f-360f-4bbb-b2e9-723235db14a4",
           "isConsultation": false,
           "origOrder": 0
         }
       ]
+    },
+    {
+      "room": "Trusteeship Council",
+      "meetings": []
+    },
+    {
+      "room": "Economic and Social Council",
+      "meetings": []
     }
   ],
   "meetings": [
-    "General Assembly, Eighty-first session -- Informal meeting of the plenary to commemorate and promote the International Day against Unilateral Coercive Measures",
-    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (to be held via video-teleconference)",
-    "Peacebuilding Commission -- Ambassadorial-level meeting on the anniversary of the 2025 review of the peacebuilding architecture",
-    "Security Council Committee established pursuant to resolution 1533 (2004) concerning the Democratic Republic of the Congo -- Informal consultations",
-    "Security Council Committee established pursuant to resolution 2206 (2015) concerning South Sudan -- Informal consultations",
-    "Commission for Social Development, Sixty-fifth session -- Informal briefing",
-    "Commission on the Status of Women, Seventy-first session -- Briefing to Member States on the seventy-first session of the Commission",
-    "Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons -- 9th plenary meeting",
-    "Permanent Mission of Tajikistan, Permanent Mission of Thailand -- Meeting of the Group of Friends of Water on key water developments in 2025 and priorities for collective action in 2026 (co-organized by the Permanent Missions of Tajikistan and Thailand)",
-    "United Nations Office on Drugs and Crime (UNODC) -- Presentation of the United Nations Office on Drugs and Crime Global Report on Trafficking in Persons 2026 (organized by the United Nations Office on Drugs and Crime (UNODC))",
-    "United Nations Volunteers, Permanent Mission of France, Permanent Mission of Kazakhstan, Permanent Mission of Zambia -- Closing event for the International Year of Volunteers for Sustainable Development 2026 (organized by United Nations Volunteers in collaboration with the Permanent Missions of France, Kazakhstan and Zambia)"
+    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
+    "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies -- Dedicated thematic group meeting",
+    "General Assembly -- 47th plenary meeting",
+    "Security Council -- 10283rd meeting",
+    "Security Council -- 10284th meeting",
+    "Security Council -- 10285th meeting"
   ]
 }
