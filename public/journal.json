@@ -1,18 +1,26 @@
 {
-  "date": "2026-12-07",
-  "fetched_at": "2026-12-08T03:29:36.535Z",
-  "ny_date": "2026-12-07",
+  "date": "2026-12-08",
+  "fetched_at": "2026-12-08T15:13:22.415Z",
+  "ny_date": "2026-12-08",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-07 -- 6 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-08 -- 11 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "47th plenary meeting",
+          "title": "48th plenary meeting",
           "agenda": [],
-          "id": "de400e39-a242-4b89-b53c-25491bb671bb",
+          "id": "672576ed-b76e-4447-804e-78949ab4755b",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "3:00 PM",
+          "title": "49th plenary meeting",
+          "agenda": [],
+          "id": "41e19cf2-6cf9-4aa2-b3f4-7295b79fba54",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -23,25 +31,25 @@
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "10283rd meeting",
+          "title": "10286th meeting",
           "agenda": [],
-          "id": "d3d54324-2fee-45ba-8d8e-ded281ed833b",
-          "isConsultation": false,
-          "origOrder": 0
-        },
-        {
-          "time": "Followed By",
-          "title": "10284th meeting",
-          "agenda": [],
-          "id": "16bc6962-1782-4bdc-b0b6-c7daddcece25",
+          "id": "2ffca47a-bb42-445c-af88-25a6ce67d34d",
           "isConsultation": false,
           "origOrder": 0
         },
         {
           "time": "3:00 PM",
-          "title": "10285th meeting",
+          "title": "Consultations of the whole [Closed]",
           "agenda": [],
-          "id": "93052e1f-360f-4bbb-b2e9-723235db14a4",
+          "id": "881c9ce9-ff67-4d6b-889b-8d8cc60ae0e3",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "Followed By",
+          "title": "10287th meeting [Closed]",
+          "agenda": [],
+          "id": "2bf5b6c9-9022-4abd-bfda-c05c47a35dba",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -49,19 +57,42 @@
     },
     {
       "room": "Trusteeship Council",
-      "meetings": []
+      "meetings": [
+        {
+          "time": "10:00 AM",
+          "title": "Peacebuilding Commission -- Ambassadorial-level meeting with the Peacebuilding Fund Advisory Group",
+          "agenda": [],
+          "id": "4f9bf99a-78e4-496b-9db5-0e39dfd0a51d",
+          "isConsultation": false,
+          "origOrder": 0
+        }
+      ]
     },
     {
       "room": "Economic and Social Council",
-      "meetings": []
+      "meetings": [
+        {
+          "time": "3:00 PM",
+          "title": "General Assembly, Eighty-first session -- Informal consultations on the midterm review of the Doha Programme of Action for the Least Developed Countries",
+          "agenda": [],
+          "id": "1a726027-6615-4b04-aeb6-5e00847286db",
+          "isConsultation": false,
+          "origOrder": 0
+        }
+      ]
     }
   ],
   "meetings": [
+    "General Assembly, Eighty-first session -- Informal consultations on the midterm review of the Doha Programme of Action for the Least Developed Countries",
     "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
     "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies -- Dedicated thematic group meeting",
-    "General Assembly -- 47th plenary meeting",
-    "Security Council -- 10283rd meeting",
-    "Security Council -- 10284th meeting",
-    "Security Council -- 10285th meeting"
+    "Peacebuilding Commission -- Ambassadorial-level meeting with the Peacebuilding Fund Advisory Group",
+    "General Assembly -- 48th plenary meeting",
+    "General Assembly -- 49th plenary meeting",
+    "Security Council -- 10286th meeting",
+    "Security Council -- Consultations of the whole [Closed]",
+    "Security Council -- 10287th meeting [Closed]",
+    "Security Council Practices and Charter Research Branch, Security Council Affairs Division, Department of Political and Peacebuilding Affairs (DPPA) -- Information session for Security Council members and Member States on the 2027 Appeal for the Trust Fund for the Updating of the Repertoire of the Practice of the Security Council (organized by the Security Council Practices and Charter Research Branch, Security Council Affairs Division, Department of Political and Peacebuilding Affairs (DPPA))",
+    "Arab Group -- Meeting (at the ambassadorial level)"
   ]
 }
