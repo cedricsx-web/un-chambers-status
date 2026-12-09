@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-08",
-  "fetched_at": "2026-12-09T00:40:27.471Z",
-  "ny_date": "2026-12-08",
+  "date": "2026-12-09",
+  "fetched_at": "2026-12-09T14:41:19.945Z",
+  "ny_date": "2026-12-09",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-08 -- 11 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-09 -- 11 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "48th plenary meeting",
+          "title": "50th plenary meeting",
           "agenda": [],
-          "id": "672576ed-b76e-4447-804e-78949ab4755b",
+          "id": "a787aaeb-07b4-45ff-85a0-3a96c47150ac",
           "isConsultation": false,
           "origOrder": 0
         },
         {
           "time": "3:00 PM",
-          "title": "49th plenary meeting",
+          "title": "51st plenary meeting",
           "agenda": [],
-          "id": "41e19cf2-6cf9-4aa2-b3f4-7295b79fba54",
+          "id": "f0305d06-4cc7-48a4-9102-c25658fba5cb",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -31,25 +31,25 @@
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "10286th meeting",
+          "title": "10288th meeting",
           "agenda": [],
-          "id": "2ffca47a-bb42-445c-af88-25a6ce67d34d",
-          "isConsultation": false,
-          "origOrder": 0
-        },
-        {
-          "time": "3:00 PM",
-          "title": "Consultations of the whole [Closed]",
-          "agenda": [],
-          "id": "881c9ce9-ff67-4d6b-889b-8d8cc60ae0e3",
+          "id": "74db6881-c416-448c-85c0-1ea498f718d1",
           "isConsultation": false,
           "origOrder": 0
         },
         {
           "time": "Followed By",
-          "title": "10287th meeting [Closed]",
+          "title": "Consultations of the whole [Closed]",
           "agenda": [],
-          "id": "2bf5b6c9-9022-4abd-bfda-c05c47a35dba",
+          "id": "01a256b0-e9c7-7aee-b436-9ce0ac8892bf",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "3:00 PM",
+          "title": "10289th meeting",
+          "agenda": [],
+          "id": "a217c270-3505-476e-bfab-11e7281bf50f",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -59,10 +59,10 @@
       "room": "Trusteeship Council",
       "meetings": [
         {
-          "time": "10:00 AM",
-          "title": "Peacebuilding Commission -- Ambassadorial-level meeting with the Peacebuilding Fund Advisory Group",
+          "time": "11:00 AM",
+          "title": "Office on Genocide Prevention and the Responsibility to Protect (OSAPG) -- Event entitled “The Path Forward: Emerging Challenges and Opportunities in Genocide Prevention” (on the occasion of the seventy-eighth anniversary of the Convention on the Prevention and Punishment of the Crime of Genocide and the International Day of Commemoration and Dignity of the Victims of the Crime of Genocide and of the Prevention of this Crime) (organized by the Office on Genocide Prevention and the Responsibility to Protect (OSAPG))",
           "agenda": [],
-          "id": "4f9bf99a-78e4-496b-9db5-0e39dfd0a51d",
+          "id": "26662981-2b66-4958-92b9-76881f9e40d9",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -72,27 +72,35 @@
       "room": "Economic and Social Council",
       "meetings": [
         {
-          "time": "3:00 PM",
-          "title": "General Assembly, Eighty-first session -- Informal consultations on the midterm review of the Doha Programme of Action for the Least Developed Countries",
+          "time": "10:00 AM",
+          "title": "Committee on the Exercise of the Inalienable Rights of the Palestinian People -- Briefing on “Advancing the Two-State Solution: From Shared Commitments to Coordinated Action”",
           "agenda": [],
-          "id": "1a726027-6615-4b04-aeb6-5e00847286db",
+          "id": "f551895d-0882-4693-b340-48a26668c457",
           "isConsultation": false,
           "origOrder": 0
+        },
+        {
+          "time": "3:00 PM",
+          "title": "Committee on the Exercise of the Inalienable Rights of the Palestinian People -- Briefing on “Advancing the Two-State Solution: From Shared Commitments to Coordinated Action”",
+          "agenda": [],
+          "id": "1c006f9a-812d-4e1e-b692-688b2a6c90af",
+          "isConsultation": false,
+          "origOrder": 1
         }
       ]
     }
   ],
   "meetings": [
-    "General Assembly, Eighty-first session -- Informal consultations on the midterm review of the Doha Programme of Action for the Least Developed Countries",
-    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
+    "Fifth Committee, Eighty-first session -- Informal consultations",
+    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (to be held via video-teleconference)",
+    "Committee on the Exercise of the Inalienable Rights of the Palestinian People -- Briefing on “Advancing the Two-State Solution: From Shared Commitments to Coordinated Action”",
     "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies -- Dedicated thematic group meeting",
-    "Peacebuilding Commission -- Ambassadorial-level meeting with the Peacebuilding Fund Advisory Group",
-    "General Assembly -- 48th plenary meeting",
-    "General Assembly -- 49th plenary meeting",
-    "Security Council -- 10286th meeting",
+    "General Assembly -- 50th plenary meeting",
+    "General Assembly -- 51st plenary meeting",
+    "Security Council -- 10288th meeting",
     "Security Council -- Consultations of the whole [Closed]",
-    "Security Council -- 10287th meeting [Closed]",
-    "Security Council Practices and Charter Research Branch, Security Council Affairs Division, Department of Political and Peacebuilding Affairs (DPPA) -- Information session for Security Council members and Member States on the 2027 Appeal for the Trust Fund for the Updating of the Repertoire of the Practice of the Security Council (organized by the Security Council Practices and Charter Research Branch, Security Council Affairs Division, Department of Political and Peacebuilding Affairs (DPPA))",
-    "Arab Group -- Meeting (at the ambassadorial level)"
+    "Security Council -- 10289th meeting",
+    "General Assembly -- Informal consultations on the draft resolution entitled “Graduation of the Lao People’s Democratic Republic from the least developed country category” (under agenda item 9) (convened by the delegation of Qatar)",
+    "Office on Genocide Prevention and the Responsibility to Protect (OSAPG) -- Event entitled “The Path Forward: Emerging Challenges and Opportunities in Genocide Prevention” (on the occasion of the seventy-eighth anniversary of the Convention on the Prevention and Punishment of the Crime of Genocide and the International Day of Commemoration and Dignity of the Victims of the Crime of Genocide and of the Prevention of this Crime) (organized by the Office on Genocide Prevention and the Responsibility to Protect (OSAPG))"
   ]
 }
