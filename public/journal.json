@@ -1,57 +1,40 @@
 {
-  "date": "2026-12-09",
-  "fetched_at": "2026-12-10T04:04:39.010Z",
-  "ny_date": "2026-12-09",
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-10T05:00:10.981Z",
+  "ny_date": "2026-12-10",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-09 -- 11 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-10 -- 8 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
-      "meetings": [
-        {
-          "time": "10:00 AM",
-          "title": "50th plenary meeting",
-          "agenda": [],
-          "id": "a787aaeb-07b4-45ff-85a0-3a96c47150ac",
-          "isConsultation": false,
-          "origOrder": 0
-        },
-        {
-          "time": "3:00 PM",
-          "title": "51st plenary meeting",
-          "agenda": [],
-          "id": "f0305d06-4cc7-48a4-9102-c25658fba5cb",
-          "isConsultation": false,
-          "origOrder": 0
-        }
-      ]
+      "meetings": []
     },
     {
       "room": "Security Council",
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "10288th meeting",
+          "title": "Security Council -- 10290th meeting",
           "agenda": [],
-          "id": "74db6881-c416-448c-85c0-1ea498f718d1",
+          "id": "5d4d9d3c-efb9-4fa1-b2a1-0d5d8a7e89b2",
           "isConsultation": false,
           "origOrder": 0
         },
         {
           "time": "Followed By",
-          "title": "Consultations of the whole [Closed]",
+          "title": "Security Council -- 10291st meeting",
           "agenda": [],
-          "id": "01a256b0-e9c7-7aee-b436-9ce0ac8892bf",
+          "id": "01a25c68-4809-7280-bd57-ad257fbf1522",
           "isConsultation": false,
-          "origOrder": 0
+          "origOrder": 1
         },
         {
-          "time": "3:00 PM",
-          "title": "10289th meeting",
+          "time": "Followed By",
+          "title": "Security Council -- Consultations of the whole",
           "agenda": [],
-          "id": "a217c270-3505-476e-bfab-11e7281bf50f",
-          "isConsultation": false,
-          "origOrder": 0
+          "id": "01a25c68-480b-7a28-a66a-71632796064d",
+          "isConsultation": true,
+          "origOrder": 2
         }
       ]
     },
@@ -59,48 +42,28 @@
       "room": "Trusteeship Council",
       "meetings": [
         {
-          "time": "11:00 AM",
-          "title": "Office on Genocide Prevention and the Responsibility to Protect (OSAPG) -- Event entitled “The Path Forward: Emerging Challenges and Opportunities in Genocide Prevention” (on the occasion of the seventy-eighth anniversary of the Convention on the Prevention and Punishment of the Crime of Genocide and the International Day of Commemoration and Dignity of the Victims of the Crime of Genocide and of the Prevention of this Crime) (organized by the Office on Genocide Prevention and the Responsibility to Protect (OSAPG))",
+          "time": "3:00 PM",
+          "title": "Security Council -- 10292nd meeting",
           "agenda": [],
-          "id": "26662981-2b66-4958-92b9-76881f9e40d9",
+          "id": "b64ae6d9-2ac5-465f-873e-739f7e744ea4",
           "isConsultation": false,
-          "origOrder": 0
+          "origOrder": 3
         }
       ]
     },
     {
       "room": "Economic and Social Council",
-      "meetings": [
-        {
-          "time": "10:00 AM",
-          "title": "Committee on the Exercise of the Inalienable Rights of the Palestinian People -- Briefing on “Advancing the Two-State Solution: From Shared Commitments to Coordinated Action”",
-          "agenda": [],
-          "id": "f551895d-0882-4693-b340-48a26668c457",
-          "isConsultation": false,
-          "origOrder": 0
-        },
-        {
-          "time": "3:00 PM",
-          "title": "Committee on the Exercise of the Inalienable Rights of the Palestinian People -- Briefing on “Advancing the Two-State Solution: From Shared Commitments to Coordinated Action”",
-          "agenda": [],
-          "id": "1c006f9a-812d-4e1e-b692-688b2a6c90af",
-          "isConsultation": false,
-          "origOrder": 1
-        }
-      ]
+      "meetings": []
     }
   ],
   "meetings": [
+    "Security Council -- 10290th meeting",
+    "Security Council -- 10291st meeting",
+    "Security Council -- Consultations of the whole",
+    "Security Council -- 10292nd meeting",
     "Fifth Committee, Eighty-first session -- Informal consultations",
-    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (to be held via video-teleconference)",
-    "Committee on the Exercise of the Inalienable Rights of the Palestinian People -- Briefing on “Advancing the Two-State Solution: From Shared Commitments to Coordinated Action”",
+    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
     "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies -- Dedicated thematic group meeting",
-    "General Assembly -- 50th plenary meeting",
-    "General Assembly -- 51st plenary meeting",
-    "Security Council -- 10288th meeting",
-    "Security Council -- Consultations of the whole [Closed]",
-    "Security Council -- 10289th meeting",
-    "General Assembly -- Informal consultations on the draft resolution entitled “Graduation of the Lao People’s Democratic Republic from the least developed country category” (under agenda item 9) (convened by the delegation of Qatar)",
-    "Office on Genocide Prevention and the Responsibility to Protect (OSAPG) -- Event entitled “The Path Forward: Emerging Challenges and Opportunities in Genocide Prevention” (on the occasion of the seventy-eighth anniversary of the Convention on the Prevention and Punishment of the Crime of Genocide and the International Day of Commemoration and Dignity of the Victims of the Crime of Genocide and of the Prevention of this Crime) (organized by the Office on Genocide Prevention and the Responsibility to Protect (OSAPG))"
+    "Office of Counter-Terrorism (UNOCT) -- Quarterly briefing to Member States (organized by the Office of Counter-Terrorism (UNOCT)) All permanent representatives and permanent observers are invited to attend."
   ]
 }
