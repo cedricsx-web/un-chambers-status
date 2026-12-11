@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-10",
-  "fetched_at": "2026-12-10T05:00:10.981Z",
-  "ny_date": "2026-12-10",
+  "date": "2026-12-11",
+  "fetched_at": "2026-12-11T05:41:54.253Z",
+  "ny_date": "2026-12-11",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-10 -- 8 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-11 -- 9 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
@@ -14,17 +14,17 @@
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "Security Council -- 10290th meeting",
+          "title": "Security Council -- 10292nd meeting",
           "agenda": [],
-          "id": "5d4d9d3c-efb9-4fa1-b2a1-0d5d8a7e89b2",
+          "id": "bebec79c-5a23-4f6d-bac0-a9eb2203c60d",
           "isConsultation": false,
           "origOrder": 0
         },
         {
           "time": "Followed By",
-          "title": "Security Council -- 10291st meeting",
+          "title": "Security Council -- 10293rd meeting",
           "agenda": [],
-          "id": "01a25c68-4809-7280-bd57-ad257fbf1522",
+          "id": "c50637ec-4bc7-439f-9af6-25d8240ba1b1",
           "isConsultation": false,
           "origOrder": 1
         },
@@ -32,24 +32,31 @@
           "time": "Followed By",
           "title": "Security Council -- Consultations of the whole",
           "agenda": [],
-          "id": "01a25c68-480b-7a28-a66a-71632796064d",
+          "id": "ff8ad2a5-8abd-4314-8d29-c6d0381b160a",
           "isConsultation": true,
           "origOrder": 2
+        },
+        {
+          "time": "3:30 PM",
+          "title": "Security Council -- 10294th meeting",
+          "agenda": [],
+          "id": "cb10633b-4688-4286-b4f7-88a581e16d7f",
+          "isConsultation": false,
+          "origOrder": 3
+        },
+        {
+          "time": "Followed By",
+          "title": "Security Council -- Consultations of the whole",
+          "agenda": [],
+          "id": "9c4522dc-19bc-424a-8d09-129a4997d72f",
+          "isConsultation": true,
+          "origOrder": 4
         }
       ]
     },
     {
       "room": "Trusteeship Council",
-      "meetings": [
-        {
-          "time": "3:00 PM",
-          "title": "Security Council -- 10292nd meeting",
-          "agenda": [],
-          "id": "b64ae6d9-2ac5-465f-873e-739f7e744ea4",
-          "isConsultation": false,
-          "origOrder": 3
-        }
-      ]
+      "meetings": []
     },
     {
       "room": "Economic and Social Council",
@@ -57,13 +64,14 @@
     }
   ],
   "meetings": [
-    "Security Council -- 10290th meeting",
-    "Security Council -- 10291st meeting",
-    "Security Council -- Consultations of the whole",
     "Security Council -- 10292nd meeting",
+    "Security Council -- 10293rd meeting",
+    "Security Council -- Consultations of the whole",
+    "Security Council -- 10294th meeting",
+    "General Assembly, Eighty-first session -- Informal consultations on the midterm review of the Doha Programme of Action for the Least Developed Countries",
     "Fifth Committee, Eighty-first session -- Informal consultations",
-    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
+    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (to be held via video-teleconference)",
     "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies -- Dedicated thematic group meeting",
-    "Office of Counter-Terrorism (UNOCT) -- Quarterly briefing to Member States (organized by the Office of Counter-Terrorism (UNOCT)) All permanent representatives and permanent observers are invited to attend."
+    "Military Staff Committee -- 2165th meeting (also with virtual participation)"
   ]
 }
