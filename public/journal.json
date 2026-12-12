@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-11",
-  "fetched_at": "2026-12-11T07:05:28.823Z",
-  "ny_date": "2026-12-11",
+  "date": "2026-12-12",
+  "fetched_at": "2026-12-12T05:40:42.280Z",
+  "ny_date": "2026-12-12",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-11 -- 9 meetings",
+  "note": "Weekend -- no meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
@@ -11,48 +11,7 @@
     },
     {
       "room": "Security Council",
-      "meetings": [
-        {
-          "time": "10:00 AM",
-          "title": "Security Council -- 10292nd meeting",
-          "agenda": [],
-          "id": "bebec79c-5a23-4f6d-bac0-a9eb2203c60d",
-          "isConsultation": false,
-          "origOrder": 0
-        },
-        {
-          "time": "Followed By",
-          "title": "Security Council -- 10293rd meeting",
-          "agenda": [],
-          "id": "c50637ec-4bc7-439f-9af6-25d8240ba1b1",
-          "isConsultation": false,
-          "origOrder": 1
-        },
-        {
-          "time": "Followed By",
-          "title": "Security Council -- Consultations of the whole",
-          "agenda": [],
-          "id": "ff8ad2a5-8abd-4314-8d29-c6d0381b160a",
-          "isConsultation": true,
-          "origOrder": 2
-        },
-        {
-          "time": "3:30 PM",
-          "title": "Security Council -- 10294th meeting",
-          "agenda": [],
-          "id": "cb10633b-4688-4286-b4f7-88a581e16d7f",
-          "isConsultation": false,
-          "origOrder": 3
-        },
-        {
-          "time": "Followed By",
-          "title": "Security Council -- Consultations of the whole",
-          "agenda": [],
-          "id": "9c4522dc-19bc-424a-8d09-129a4997d72f",
-          "isConsultation": true,
-          "origOrder": 4
-        }
-      ]
+      "meetings": []
     },
     {
       "room": "Trusteeship Council",
@@ -63,15 +22,5 @@
       "meetings": []
     }
   ],
-  "meetings": [
-    "Security Council -- 10292nd meeting",
-    "Security Council -- 10293rd meeting",
-    "Security Council -- Consultations of the whole",
-    "Security Council -- 10294th meeting",
-    "General Assembly, Eighty-first session -- Informal consultations on the midterm review of the Doha Programme of Action for the Least Developed Countries",
-    "Fifth Committee, Eighty-first session -- Informal consultations",
-    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (to be held via video-teleconference)",
-    "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies -- Dedicated thematic group meeting",
-    "Military Staff Committee -- 2165th meeting (also with virtual participation)"
-  ]
+  "meetings": []
 }
