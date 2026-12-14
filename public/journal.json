@@ -1,17 +1,67 @@
 {
-  "date": "2026-12-12",
-  "fetched_at": "2026-12-12T07:02:10.771Z",
-  "ny_date": "2026-12-12",
+  "date": "2026-12-14",
+  "fetched_at": "2026-12-14T14:48:14.829Z",
+  "ny_date": "2026-12-14",
   "source": "journal-api.un.org",
-  "note": "Weekend -- no meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-14 -- 9 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
-      "meetings": []
+      "meetings": [
+        {
+          "time": "10:00 AM",
+          "title": "General Assembly, Eighty-first session -- Informal plenary meeting of the General Assembly to commemorate and promote the International Day against Colonialism in All Its Forms and Manifestations",
+          "agenda": [],
+          "id": "cd38684c-cbee-4072-802c-5aee4d92e24b",
+          "isConsultation": false,
+          "origOrder": 1
+        },
+        {
+          "time": "3:00 PM",
+          "title": "52nd plenary meeting",
+          "agenda": [],
+          "id": "ac321986-1a31-495c-a684-36705be4ceb1",
+          "isConsultation": false,
+          "origOrder": 0
+        }
+      ]
     },
     {
       "room": "Security Council",
-      "meetings": []
+      "meetings": [
+        {
+          "time": "10:00 AM",
+          "title": "10295th meeting",
+          "agenda": [],
+          "id": "9fdffe81-c676-459e-825c-767042f8c46e",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "3:00 PM",
+          "title": "10296th meeting",
+          "agenda": [],
+          "id": "ac700e45-ce41-4736-8d92-11546bd00ecd",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "Followed By",
+          "title": "Consultations of the whole [Closed]",
+          "agenda": [],
+          "id": "01a26697-7a90-7439-a2bf-a9523f073b31",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "Followed By",
+          "title": "Consultations of the whole [Closed]",
+          "agenda": [],
+          "id": "a3fa09a7-5199-4c92-83f2-613f282702e6",
+          "isConsultation": false,
+          "origOrder": 0
+        }
+      ]
     },
     {
       "room": "Trusteeship Council",
@@ -22,5 +72,15 @@
       "meetings": []
     }
   ],
-  "meetings": []
+  "meetings": [
+    "General Assembly, Eighty-first session -- Informal consultations on Beyond GDP",
+    "General Assembly, Eighty-first session -- Informal plenary meeting of the General Assembly to commemorate and promote the International Day against Colonialism in All Its Forms and Manifestations",
+    "Fifth Committee, Eighty-first session -- 14th plenary meeting",
+    "Fifth Committee, Eighty-first session -- Informal consultations",
+    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
+    "General Assembly -- 52nd plenary meeting",
+    "Security Council -- 10295th meeting",
+    "Security Council -- 10296th meeting",
+    "Security Council -- Consultations of the whole [Closed]"
+  ]
 }
