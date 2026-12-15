@@ -1,26 +1,18 @@
 {
-  "date": "2026-12-14",
-  "fetched_at": "2026-12-14T14:48:14.829Z",
-  "ny_date": "2026-12-14",
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-15T09:56:32.286Z",
+  "ny_date": "2026-12-15",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-14 -- 9 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-15 -- 11 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "General Assembly, Eighty-first session -- Informal plenary meeting of the General Assembly to commemorate and promote the International Day against Colonialism in All Its Forms and Manifestations",
+          "title": "General Assembly, Eighty-first session -- Informal meeting of the plenary on “Responsible AI: A transformation that belongs to all”",
           "agenda": [],
-          "id": "cd38684c-cbee-4072-802c-5aee4d92e24b",
-          "isConsultation": false,
-          "origOrder": 1
-        },
-        {
-          "time": "3:00 PM",
-          "title": "52nd plenary meeting",
-          "agenda": [],
-          "id": "ac321986-1a31-495c-a684-36705be4ceb1",
+          "id": "ddc931f6-9288-4a0a-a210-317f0fa69a65",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -31,56 +23,76 @@
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "10295th meeting",
+          "title": "Security Council -- 10297th meeting",
           "agenda": [],
-          "id": "9fdffe81-c676-459e-825c-767042f8c46e",
+          "id": "c8964aea-f9df-44fe-ba0a-d1a315c9882a",
           "isConsultation": false,
           "origOrder": 0
+        },
+        {
+          "time": "Followed By",
+          "title": "Security Council -- 10298th meeting",
+          "agenda": [],
+          "id": "01a275c3-e663-7211-9ab6-bcfe6c02c15d",
+          "isConsultation": false,
+          "origOrder": 1
+        },
+        {
+          "time": "Followed By",
+          "title": "Security Council -- Consultations of the whole",
+          "agenda": [],
+          "id": "01a275c3-e665-7c62-a9c8-059d38e0dcb4",
+          "isConsultation": true,
+          "origOrder": 2
         },
         {
           "time": "3:00 PM",
-          "title": "10296th meeting",
+          "title": "Security Council -- 10299th meeting",
           "agenda": [],
-          "id": "ac700e45-ce41-4736-8d92-11546bd00ecd",
+          "id": "568d01b0-f624-4fed-9202-e2d7d5ec2d76",
           "isConsultation": false,
-          "origOrder": 0
-        },
+          "origOrder": 3
+        }
+      ]
+    },
+    {
+      "room": "Trusteeship Council",
+      "meetings": [
         {
-          "time": "Followed By",
-          "title": "Consultations of the whole [Closed]",
+          "time": "3:00 PM",
+          "title": "Steering Committee on Partnerships for Small Island Developing States, Eighty-first session -- Global multi-stakeholder small island developing States partnership dialogue",
           "agenda": [],
-          "id": "01a26697-7a90-7439-a2bf-a9523f073b31",
-          "isConsultation": false,
-          "origOrder": 0
-        },
-        {
-          "time": "Followed By",
-          "title": "Consultations of the whole [Closed]",
-          "agenda": [],
-          "id": "a3fa09a7-5199-4c92-83f2-613f282702e6",
+          "id": "cb49f480-c2f8-4724-8cb8-4d942e8dd17e",
           "isConsultation": false,
           "origOrder": 0
         }
       ]
     },
     {
-      "room": "Trusteeship Council",
-      "meetings": []
-    },
-    {
       "room": "Economic and Social Council",
-      "meetings": []
+      "meetings": [
+        {
+          "time": "11:30 AM",
+          "title": "Food and Agriculture Organization of the United Nations (FAO) -- Event entitled “Mountain pastoralists: Sustaining rangelands, knowledge and livelihoods” (on the occasion of International Mountain Day (11 December)) (organized by the Food and Agriculture Organization of the United Nations (FAO))",
+          "agenda": [],
+          "id": "e5fb64b0-764a-4b05-a65f-231ced835490",
+          "isConsultation": false,
+          "origOrder": 0
+        }
+      ]
     }
   ],
   "meetings": [
-    "General Assembly, Eighty-first session -- Informal consultations on Beyond GDP",
-    "General Assembly, Eighty-first session -- Informal plenary meeting of the General Assembly to commemorate and promote the International Day against Colonialism in All Its Forms and Manifestations",
-    "Fifth Committee, Eighty-first session -- 14th plenary meeting",
+    "Security Council -- 10297th meeting",
+    "Security Council -- 10298th meeting",
+    "Security Council -- Consultations of the whole",
+    "Security Council -- 10299th meeting",
+    "General Assembly, Eighty-first session -- Informal meeting of the plenary on “Responsible AI: A transformation that belongs to all”",
+    "Fifth Committee, Eighty-first session -- 15th plenary meeting",
     "Fifth Committee, Eighty-first session -- Informal consultations",
+    "Steering Committee on Partnerships for Small Island Developing States, Eighty-first session -- Global multi-stakeholder small island developing States partnership dialogue",
     "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
-    "General Assembly -- 52nd plenary meeting",
-    "Security Council -- 10295th meeting",
-    "Security Council -- 10296th meeting",
-    "Security Council -- Consultations of the whole [Closed]"
+    "Food and Agriculture Organization of the United Nations (FAO) -- Event entitled “Mountain pastoralists: Sustaining rangelands, knowledge and livelihoods” (on the occasion of International Mountain Day (11 December)) (organized by the Food and Agriculture Organization of the United Nations (FAO))",
+    "Office for the Coordination of Humanitarian Affairs (OCHA) -- Central Emergency Response Fund High-Level Pledging Event for 2027 (organized by the Office for the Coordination of Humanitarian Affairs (OCHA))"
   ]
 }
