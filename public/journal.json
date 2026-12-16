@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-15",
-  "fetched_at": "2026-12-15T11:22:45.077Z",
-  "ny_date": "2026-12-15",
+  "date": "2026-12-16",
+  "fetched_at": "2026-12-16T05:49:59.811Z",
+  "ny_date": "2026-12-16",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-15 -- 11 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-16 -- 4 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "General Assembly, Eighty-first session -- Informal meeting of the plenary on “Responsible AI: A transformation that belongs to all”",
+          "title": "53rd plenary meeting",
           "agenda": [],
-          "id": "ddc931f6-9288-4a0a-a210-317f0fa69a65",
+          "id": "b7095fc6-6ff0-4f35-96a7-fa596559d323",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -23,76 +23,27 @@
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "Security Council -- 10297th meeting",
+          "title": "10300th meeting",
           "agenda": [],
-          "id": "c8964aea-f9df-44fe-ba0a-d1a315c9882a",
+          "id": "c5a5a0fc-d3d0-4759-86a1-f60f557bdcfd",
           "isConsultation": false,
           "origOrder": 0
-        },
-        {
-          "time": "Followed By",
-          "title": "Security Council -- 10298th meeting",
-          "agenda": [],
-          "id": "01a275c3-e663-7211-9ab6-bcfe6c02c15d",
-          "isConsultation": false,
-          "origOrder": 1
-        },
-        {
-          "time": "Followed By",
-          "title": "Security Council -- Consultations of the whole",
-          "agenda": [],
-          "id": "01a275c3-e665-7c62-a9c8-059d38e0dcb4",
-          "isConsultation": true,
-          "origOrder": 2
-        },
-        {
-          "time": "3:00 PM",
-          "title": "Security Council -- 10299th meeting",
-          "agenda": [],
-          "id": "568d01b0-f624-4fed-9202-e2d7d5ec2d76",
-          "isConsultation": false,
-          "origOrder": 3
         }
       ]
     },
     {
       "room": "Trusteeship Council",
-      "meetings": [
-        {
-          "time": "3:00 PM",
-          "title": "Steering Committee on Partnerships for Small Island Developing States, Eighty-first session -- Global multi-stakeholder small island developing States partnership dialogue",
-          "agenda": [],
-          "id": "cb49f480-c2f8-4724-8cb8-4d942e8dd17e",
-          "isConsultation": false,
-          "origOrder": 0
-        }
-      ]
+      "meetings": []
     },
     {
       "room": "Economic and Social Council",
-      "meetings": [
-        {
-          "time": "11:30 AM",
-          "title": "Food and Agriculture Organization of the United Nations (FAO) -- Event entitled “Mountain pastoralists: Sustaining rangelands, knowledge and livelihoods” (on the occasion of International Mountain Day (11 December)) (organized by the Food and Agriculture Organization of the United Nations (FAO))",
-          "agenda": [],
-          "id": "e5fb64b0-764a-4b05-a65f-231ced835490",
-          "isConsultation": false,
-          "origOrder": 0
-        }
-      ]
+      "meetings": []
     }
   ],
   "meetings": [
-    "Security Council -- 10297th meeting",
-    "Security Council -- 10298th meeting",
-    "Security Council -- Consultations of the whole",
-    "Security Council -- 10299th meeting",
-    "General Assembly, Eighty-first session -- Informal meeting of the plenary on “Responsible AI: A transformation that belongs to all”",
-    "Fifth Committee, Eighty-first session -- 15th plenary meeting",
     "Fifth Committee, Eighty-first session -- Informal consultations",
-    "Steering Committee on Partnerships for Small Island Developing States, Eighty-first session -- Global multi-stakeholder small island developing States partnership dialogue",
-    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
-    "Food and Agriculture Organization of the United Nations (FAO) -- Event entitled “Mountain pastoralists: Sustaining rangelands, knowledge and livelihoods” (on the occasion of International Mountain Day (11 December)) (organized by the Food and Agriculture Organization of the United Nations (FAO))",
-    "Office for the Coordination of Humanitarian Affairs (OCHA) -- Central Emergency Response Fund High-Level Pledging Event for 2027 (organized by the Office for the Coordination of Humanitarian Affairs (OCHA))"
+    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (to be held via video-teleconference)",
+    "General Assembly -- 53rd plenary meeting",
+    "Security Council -- 10300th meeting"
   ]
 }
