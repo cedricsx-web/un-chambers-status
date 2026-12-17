@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-16",
-  "fetched_at": "2026-12-16T22:10:10.319Z",
-  "ny_date": "2026-12-16",
+  "date": "2026-12-17",
+  "fetched_at": "2026-12-17T14:36:37.279Z",
+  "ny_date": "2026-12-17",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-16 -- 4 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-17 -- 10 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "53rd plenary meeting",
+          "title": "54th plenary meeting",
           "agenda": [],
-          "id": "b7095fc6-6ff0-4f35-96a7-fa596559d323",
+          "id": "f1ef8e79-517f-46c5-8f77-179bd63f6c71",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -23,9 +23,41 @@
       "meetings": [
         {
           "time": "10:00 AM",
-          "title": "10300th meeting",
+          "title": "10301st meeting",
           "agenda": [],
-          "id": "c5a5a0fc-d3d0-4759-86a1-f60f557bdcfd",
+          "id": "d4c62c97-7e19-4be6-a65f-ffc13a21ad93",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "Followed By",
+          "title": "10302nd meeting",
+          "agenda": [],
+          "id": "01a280b5-6772-7124-b3ba-5dc1c7510058",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "Followed By",
+          "title": "Consultations of the whole [Closed]",
+          "agenda": [],
+          "id": "01a280b5-6772-7be2-bd0f-95e6829b70ff",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "3:00 PM",
+          "title": "10303rd meeting",
+          "agenda": [],
+          "id": "307de914-1c61-48a8-b0be-a968f5df81c1",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "Followed By",
+          "title": "10304th meeting",
+          "agenda": [],
+          "id": "01a280b5-6772-7531-9bb9-8da744792857",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -37,13 +69,28 @@
     },
     {
       "room": "Economic and Social Council",
-      "meetings": []
+      "meetings": [
+        {
+          "time": "3:00 PM",
+          "title": "Economic and Social Council, 2027 session -- 3rd plenary meeting",
+          "agenda": [],
+          "id": "17afc6ae-521a-4bc4-86d9-d2d2ae11869c",
+          "isConsultation": false,
+          "origOrder": 0
+        }
+      ]
     }
   ],
   "meetings": [
     "Fifth Committee, Eighty-first session -- Informal consultations",
-    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (to be held via video-teleconference)",
-    "General Assembly -- 53rd plenary meeting",
-    "Security Council -- 10300th meeting"
+    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
+    "Economic and Social Council, 2027 session -- 3rd plenary meeting",
+    "General Assembly -- 54th plenary meeting",
+    "Security Council -- 10301st meeting",
+    "Security Council -- 10302nd meeting",
+    "Security Council -- Consultations of the whole [Closed]",
+    "Security Council -- 10303rd meeting",
+    "Security Council -- 10304th meeting",
+    "Office of Counter-Terrorism (UNOCT),Government of Qatar,Government of the Philippines,International Basketball Federation (FIBA),FIBA Foundation -- High-level briefing entitled “Protecting Sport and Harnessing the Power of Basketball to Strengthen Youth Resilience” (on the occasion of World Basketball Day (21 December)) (organized by the Office of Counter-Terrorism (UNOCT) in partnership with the Government of Qatar, the Government of the Philippines, the International Basketball Federation (FIBA) and the FIBA Foundation)"
   ]
 }
