@@ -1,96 +1,71 @@
 {
-  "date": "2026-12-17",
-  "fetched_at": "2026-12-17T18:58:42.230Z",
-  "ny_date": "2026-12-17",
+  "date": "2026-12-18",
+  "fetched_at": "2026-12-18T14:39:17.407Z",
+  "ny_date": "2026-12-18",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-17 -- 10 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-18 -- 9 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
-      "meetings": [
-        {
-          "time": "10:00 AM",
-          "title": "54th plenary meeting",
-          "agenda": [],
-          "id": "f1ef8e79-517f-46c5-8f77-179bd63f6c71",
-          "isConsultation": false,
-          "origOrder": 0
-        }
-      ]
+      "meetings": []
     },
     {
       "room": "Security Council",
       "meetings": [
         {
-          "time": "10:00 AM",
-          "title": "10301st meeting",
+          "time": "12:00 PM",
+          "title": "Security Council -- 10305th meeting",
           "agenda": [],
-          "id": "d4c62c97-7e19-4be6-a65f-ffc13a21ad93",
-          "isConsultation": false,
-          "origOrder": 0
-        },
-        {
-          "time": "Followed By",
-          "title": "10302nd meeting",
-          "agenda": [],
-          "id": "01a280b5-6772-7124-b3ba-5dc1c7510058",
-          "isConsultation": false,
-          "origOrder": 0
-        },
-        {
-          "time": "Followed By",
-          "title": "Consultations of the whole [Closed]",
-          "agenda": [],
-          "id": "01a280b5-6772-7be2-bd0f-95e6829b70ff",
+          "id": "01a285f7-3962-7048-a47d-4ee2c7a1d42f",
           "isConsultation": false,
           "origOrder": 0
         },
         {
           "time": "3:00 PM",
-          "title": "10303rd meeting",
+          "title": "Security Council -- 10306th meeting",
           "agenda": [],
-          "id": "307de914-1c61-48a8-b0be-a968f5df81c1",
+          "id": "5ee7fc77-cb2d-41e2-9370-e152d6a37348",
           "isConsultation": false,
-          "origOrder": 0
-        },
-        {
-          "time": "Followed By",
-          "title": "10304th meeting",
-          "agenda": [],
-          "id": "01a280b5-6772-7531-9bb9-8da744792857",
-          "isConsultation": false,
-          "origOrder": 0
+          "origOrder": 1
         }
       ]
     },
     {
       "room": "Trusteeship Council",
-      "meetings": []
+      "meetings": [
+        {
+          "time": "10:00 AM",
+          "title": "General Assembly, Eighty-first session -- Informal meeting of the plenary to hear a briefing by the Secretary-General on the UN80 Initiative",
+          "agenda": [],
+          "id": "f52b5b4f-3e5e-4584-a2d7-4fb8c40f3cad",
+          "isConsultation": false,
+          "origOrder": 0
+        }
+      ]
     },
     {
       "room": "Economic and Social Council",
       "meetings": [
         {
-          "time": "3:00 PM",
-          "title": "Economic and Social Council, 2027 session -- 3rd plenary meeting",
+          "time": "4:30 PM",
+          "title": "Security Council -- Briefing to non-Council members",
           "agenda": [],
-          "id": "17afc6ae-521a-4bc4-86d9-d2d2ae11869c",
+          "id": "310db202-85ed-4eb4-b361-7bc56842d834",
           "isConsultation": false,
-          "origOrder": 0
+          "origOrder": 2
         }
       ]
     }
   ],
   "meetings": [
-    "Fifth Committee, Eighty-first session -- Informal consultations",
-    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (also with virtual participation)",
-    "Economic and Social Council, 2027 session -- 3rd plenary meeting",
-    "General Assembly -- 54th plenary meeting",
-    "Security Council -- 10301st meeting",
-    "Security Council -- 10302nd meeting",
-    "Security Council -- Consultations of the whole [Closed]",
-    "Security Council -- 10303rd meeting",
-    "Security Council -- 10304th meeting",
-    "Office of Counter-Terrorism (UNOCT),Government of Qatar,Government of the Philippines,International Basketball Federation (FIBA),FIBA Foundation -- High-level briefing entitled “Protecting Sport and Harnessing the Power of Basketball to Strengthen Youth Resilience” (on the occasion of World Basketball Day (21 December)) (organized by the Office of Counter-Terrorism (UNOCT) in partnership with the Government of Qatar, the Government of the Philippines, the International Basketball Federation (FIBA) and the FIBA Foundation)"
+    "Security Council -- 10305th meeting",
+    "Security Council -- 10306th meeting",
+    "Security Council -- Briefing to non-Council members",
+    "General Assembly, Eighty-first session -- Informal meeting of the plenary to hear a briefing by the Secretary-General on the UN80 Initiative",
+    "Advisory Committee on Administrative and Budgetary Questions -- Meeting (to be held remotely without physical presence)",
+    "Security Council Committee established pursuant to resolution 1540 (2004) -- Open briefing for Member States and international, regional and sub-regional organizations",
+    "Military Staff Committee -- 2166th meeting",
+    "Office of the High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States (UN-OHRLLS) -- Ambassadorial consultation between the Secretary-General’s High-level panel on the Freedom of Transit for Landlocked Developing Countries and the Group of Landlocked Developing Countries (organized by the Office of the High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States (UN-OHRLLS))",
+    "Office of the High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States (UN-OHRLLS) -- Consultation between the Secretary General’s High-level panel on the Freedom of Transit for Landlocked Developing Countries and the Group of Friends of Landlocked Developing Countries, transit countries and partners (organized by the Office of the High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States (UN-OHRLLS))"
   ]
 }
