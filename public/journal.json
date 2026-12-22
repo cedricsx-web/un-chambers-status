@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-21",
-  "fetched_at": "2026-12-21T22:01:43.193Z",
-  "ny_date": "2026-12-21",
+  "date": "2026-12-22",
+  "fetched_at": "2026-12-22T19:03:06.365Z",
+  "ny_date": "2026-12-22",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-21 -- 4 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-22 -- 6 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
@@ -11,41 +11,16 @@
     },
     {
       "room": "Security Council",
-      "meetings": [
-        {
-          "time": "10:00 AM",
-          "title": "Security Council -- 10307th meeting",
-          "agenda": [],
-          "id": "b2215a5a-5041-4582-89f3-eb886988b79c",
-          "isConsultation": false,
-          "origOrder": 0
-        },
-        {
-          "time": "3:00 PM",
-          "title": "Security Council -- 10308th meeting",
-          "agenda": [],
-          "id": "01a28b35-7888-7262-94ff-622e587c37ca",
-          "isConsultation": false,
-          "origOrder": 1
-        },
-        {
-          "time": "Followed By",
-          "title": "Security Council -- 10309th meeting",
-          "agenda": [],
-          "id": "01a29984-f00e-7e82-98b3-d958dcac85f4",
-          "isConsultation": false,
-          "origOrder": 2
-        }
-      ]
+      "meetings": []
     },
     {
       "room": "Trusteeship Council",
       "meetings": [
         {
-          "time": "11:30 AM",
-          "title": "Permanent Mission of India -- Event entitled “Dhyāna–An Inner Journey Towards Global Well-being” (on the occasion of World Meditation Day) (organized by the Permanent Mission of India)",
+          "time": "10:00 AM",
+          "title": "General Assembly, Eighty-first session -- Informal meeting of the plenary on next steps in the Secretary-General appointment process",
           "agenda": [],
-          "id": "029ca025-da60-4874-b767-3fe41581ed89",
+          "id": "01a29a3e-457f-784b-9e7b-2cfc7717b454",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -57,9 +32,11 @@
     }
   ],
   "meetings": [
-    "Security Council -- 10307th meeting",
-    "Security Council -- 10308th meeting",
-    "Security Council -- 10309th meeting",
-    "Permanent Mission of India -- Event entitled “Dhyāna–An Inner Journey Towards Global Well-being” (on the occasion of World Meditation Day) (organized by the Permanent Mission of India)"
+    "General Assembly, Eighty-first session -- Informal meeting of the plenary on next steps in the Secretary-General appointment process",
+    "Security Council Committee established pursuant to resolution 1591 (2005) concerning the Sudan -- Informal consultations",
+    "Security Council Committee established pursuant to resolution 1718 (2006) -- Informal consultations",
+    "Security Council Committee established pursuant to resolution 1970 (2011) concerning Libya -- Informal consultations",
+    "Security Council Committee established pursuant to resolution 2206 (2015) concerning South Sudan -- Informal consultations",
+    "United Nations Sustainable Development Group System-wide Evaluation Office,Executive Office of the Secretary-General -- Briefing to Member States on the System-Wide Evaluation of United Nations system coordination in the Sahel between 2013 and 2025 (organized by the United Nations Sustainable Development Group System-wide Evaluation Office in partnership with the Executive Office of the Secretary-General)"
   ]
 }
