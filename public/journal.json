@@ -1,30 +1,47 @@
 {
-  "date": "2026-12-22",
-  "fetched_at": "2026-12-22T20:23:33.374Z",
-  "ny_date": "2026-12-22",
+  "date": "2026-12-23",
+  "fetched_at": "2026-12-23T18:54:19.119Z",
+  "ny_date": "2026-12-23",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-22 -- 6 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-23 -- 3 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
-      "meetings": []
-    },
-    {
-      "room": "Security Council",
-      "meetings": []
-    },
-    {
-      "room": "Trusteeship Council",
       "meetings": [
         {
-          "time": "10:00 AM",
-          "title": "General Assembly, Eighty-first session -- Informal meeting of the plenary on next steps in the Secretary-General appointment process",
+          "time": "3:00 PM",
+          "title": "54th plenary meeting (resumed)",
           "agenda": [],
-          "id": "01a29a3e-457f-784b-9e7b-2cfc7717b454",
+          "id": "01a29999-7d8b-7990-a805-5b033641a48d",
           "isConsultation": false,
           "origOrder": 0
         }
       ]
+    },
+    {
+      "room": "Security Council",
+      "meetings": [
+        {
+          "time": "10:00 AM",
+          "title": "10310th meeting",
+          "agenda": [],
+          "id": "01a29f49-29ce-706a-969b-30e0b8520b7d",
+          "isConsultation": false,
+          "origOrder": 0
+        },
+        {
+          "time": "Followed By",
+          "title": "10311th meeting",
+          "agenda": [],
+          "id": "01a29f49-29ce-7b50-a97d-22b414ee4bf6",
+          "isConsultation": false,
+          "origOrder": 0
+        }
+      ]
+    },
+    {
+      "room": "Trusteeship Council",
+      "meetings": []
     },
     {
       "room": "Economic and Social Council",
@@ -32,11 +49,8 @@
     }
   ],
   "meetings": [
-    "General Assembly, Eighty-first session -- Informal meeting of the plenary on next steps in the Secretary-General appointment process",
-    "Security Council Committee established pursuant to resolution 1591 (2005) concerning the Sudan -- Informal consultations",
-    "Security Council Committee established pursuant to resolution 1718 (2006) -- Informal consultations",
-    "Security Council Committee established pursuant to resolution 1970 (2011) concerning Libya -- Informal consultations",
-    "Security Council Committee established pursuant to resolution 2206 (2015) concerning South Sudan -- Informal consultations",
-    "United Nations Sustainable Development Group System-wide Evaluation Office,Executive Office of the Secretary-General -- Briefing to Member States on the System-Wide Evaluation of United Nations system coordination in the Sahel between 2013 and 2025 (organized by the United Nations Sustainable Development Group System-wide Evaluation Office in partnership with the Executive Office of the Secretary-General)"
+    "General Assembly -- 54th plenary meeting (resumed)",
+    "Security Council -- 10310th meeting",
+    "Security Council -- 10311th meeting"
   ]
 }
