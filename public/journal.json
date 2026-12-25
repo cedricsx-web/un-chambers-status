@@ -1,43 +1,17 @@
 {
-  "date": "2026-12-23",
-  "fetched_at": "2026-12-23T19:55:12.231Z",
-  "ny_date": "2026-12-23",
+  "date": "2026-12-25",
+  "fetched_at": "2026-12-25T19:10:50.269Z",
+  "ny_date": "2026-12-25",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-23 -- 3 meetings",
+  "note": "No meetings today",
   "chambers": [
     {
       "room": "General Assembly Hall",
-      "meetings": [
-        {
-          "time": "3:00 PM",
-          "title": "54th plenary meeting (resumed)",
-          "agenda": [],
-          "id": "01a29999-7d8b-7990-a805-5b033641a48d",
-          "isConsultation": false,
-          "origOrder": 0
-        }
-      ]
+      "meetings": []
     },
     {
       "room": "Security Council",
-      "meetings": [
-        {
-          "time": "10:00 AM",
-          "title": "10310th meeting",
-          "agenda": [],
-          "id": "01a29f49-29ce-706a-969b-30e0b8520b7d",
-          "isConsultation": false,
-          "origOrder": 0
-        },
-        {
-          "time": "Followed By",
-          "title": "10311th meeting",
-          "agenda": [],
-          "id": "01a29f49-29ce-7b50-a97d-22b414ee4bf6",
-          "isConsultation": false,
-          "origOrder": 0
-        }
-      ]
+      "meetings": []
     },
     {
       "room": "Trusteeship Council",
@@ -48,9 +22,5 @@
       "meetings": []
     }
   ],
-  "meetings": [
-    "General Assembly -- 54th plenary meeting (resumed)",
-    "Security Council -- 10310th meeting",
-    "Security Council -- 10311th meeting"
-  ]
+  "meetings": []
 }
