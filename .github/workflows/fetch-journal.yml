@@ -2,14 +2,11 @@ name: Fetch UN Journal
 
 on:
   schedule:
-    # Times are UTC. GitHub schedules cannot follow New York daylight
-    # saving, so this covers both seasons and the "Check time" step
-    # below keeps only the runs meant for 7, 8 and 9 am New York time.
-    # Minute 7, not 0: GitHub delays or drops runs set on the hour.
-    - cron: "7 11 * * 1-5"
-    - cron: "7 12 * * 1-5"
-    - cron: "7 13 * * 1-5"
-    - cron: "7 14 * * 1-5"
+    # Hourly from 5:07 to 14:07 UTC, which starts at midnight New York
+    # time in winter and 1 am in summer. GitHub often starts scheduled
+    # runs hours late, so many early runs make a morning update likely.
+    # The "Check time" step below skips the ones that are not needed.
+    - cron: "7 5-14 * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,27 +25,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Check time
         id: gate
         run: |
           if [ "${{ github.event_name }}" != "schedule" ]; then
             echo "Manual run, going ahead"; echo "go=yes" >> "$GITHUB_OUTPUT"; exit 0
           fi
-          # Hour this run was planned for, in UTC, from its cron line
-          UTC_H=$(echo "${{ github.event.schedule }}" | awk '{print $2}')
-          # New York offset right now: 4 in summer, 5 in winter
-          OFF=$(TZ=America/New_York date +%z | cut -c2-3 | sed 's/^0//')
-          NY_H=$((UTC_H - OFF))
-          echo "Planned for ${NY_H}:07 New York time"
-          if [ "$NY_H" -ge 7 ] && [ "$NY_H" -le 9 ]; then
-            echo "go=yes" >> "$GITHUB_OUTPUT"
+          TODAY=$(TZ=America/New_York date +%Y-%m-%d)
+          HOUR=$(TZ=America/New_York date +%-H)
+          SAVED=$(jq -r '.date // ""' public/journal.json 2>/dev/null || true)
+          echo "New York: $TODAY, hour $HOUR. Saved journal: $SAVED"
+          if [ "$SAVED" != "$TODAY" ]; then
+            echo "Today is missing, fetching"; echo "go=yes" >> "$GITHUB_OUTPUT"
+          elif [ "$HOUR" -lt 10 ]; then
+            echo "Morning refresh"; echo "go=yes" >> "$GITHUB_OUTPUT"
           else
-            echo "Outside 7-9 am, skipping"; echo "go=no" >> "$GITHUB_OUTPUT"
+            echo "Already have today, skipping"; echo "go=no" >> "$GITHUB_OUTPUT"
           fi
-
-      - name: Checkout
-        if: steps.gate.outputs.go == 'yes'
-        uses: actions/checkout@v4
 
       - name: Setup Node
         if: steps.gate.outputs.go == 'yes'
