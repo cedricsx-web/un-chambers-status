@@ -394,6 +394,7 @@ export default function App() {
   const [dots,setDots]=useState(".");
   const [loadingMsg,setLoadingMsg]=useState("Fetching UN Journal");
   const fetchedRef=useRef(false);
+  const lastAutoRef=useRef(0);
   const [showAddForm,setShowAddForm]=useState(false);
   const [extraMeetings,setExtraMeetings]=useState([]);
   const [deletedExtraIds,setDeletedExtraIds]=useState([]);
@@ -441,6 +442,15 @@ export default function App() {
     const dotI=setInterval(function(){setDots(function(d){return d.length>=3?".":d+".";});},500);
     return function(){clearInterval(msgI);clearInterval(dotI);};
   },[loading]);
+
+  // Load the journal on open, on return to the app, and every 5 minutes
+  useEffect(function(){
+    autoRefresh(true);
+    const interval=setInterval(function(){autoRefresh(false);},300000);
+    function onVisible(){if(document.visibilityState==="visible")autoRefresh(false);}
+    document.addEventListener("visibilitychange",onVisible);
+    return function(){clearInterval(interval);document.removeEventListener("visibilitychange",onVisible);};
+  },[]);
 
   // Poll shared state every 30s so all guides stay in sync
   useEffect(function(){
@@ -537,7 +547,7 @@ export default function App() {
             const jr=await fetch(RAW+"?t="+Date.now());
             if(jr.ok){
               const jd=await jr.json();
-              if(jd.date===todayNY()&&jd.meetings&&jd.meetings.length>0){
+              if(jd.date===todayNY()&&jd.meetings){
                 clearInterval(poll);
                 setTriggerMsg("Updated! Reloading...");
                 setData({chambers:jd.chambers||[],meetings:jd.meetings||[],date:jd.date,fetched_at:jd.fetched_at});
@@ -801,8 +811,30 @@ export default function App() {
     const res=await fetch(RAW+"?t="+Date.now());
     if(!res.ok)throw new Error("journal.json not found ("+res.status+")");
     const json=await res.json();
-    if(!json.meetings||json.meetings.length===0)throw new Error("journal.json has 0 meetings");
+    if(!json.meetings)throw new Error("journal.json has no meetings list");
     return {chambers:json.chambers||[],meetings:json.meetings||[],date:json.date||null,fetched_at:json.fetched_at||null};
+  }
+
+  // If the saved journal is not today's, start a fetch without anyone tapping.
+  // At most once every 15 minutes per device.
+  function autoTriggerIfOld(date){
+    if(!GH_TOKEN||date===todayNY())return;
+    let last=lastAutoRef.current;
+    try{last=Math.max(last,parseInt(localStorage.getItem("autoFetchAt")||"0",10)||0);}catch(e){}
+    if(Date.now()-last<900000)return;
+    lastAutoRef.current=Date.now();
+    try{localStorage.setItem("autoFetchAt",String(Date.now()));}catch(e){}
+    triggerFetchWorkflow();
+  }
+  async function autoRefresh(first){
+    if(!first&&document.visibilityState==="hidden")return;
+    if(first){await fetchBriefing();}
+    const live=await fetchLiveJournal().catch(function(e){console.warn("journal.json:",e.message);return null;});
+    if(!live)return;
+    setDateLabel(formatDate(new Date()));
+    setData(live);
+    setJournalSource("live");
+    autoTriggerIfOld(live.date);
   }
 
   async function fetchBriefing(){
