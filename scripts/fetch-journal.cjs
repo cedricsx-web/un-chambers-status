@@ -3,7 +3,7 @@
 // 2. Fetches UN News RSS -> saves 5 topics to Supabase
 // Zero Claude API calls.
 
-const { writeFileSync, mkdirSync } = require("fs");
+const { writeFileSync, mkdirSync, readFileSync } = require("fs");
 const puppeteer = require("puppeteer");
 const https = require("https");
 
@@ -397,6 +397,40 @@ async function updateObservancesInSupabase(observances) {
   console.log("Updated "+updated+"/"+observances.length+" observances in Supabase");
 }
 
+// -- Days with no meetings (holidays, recess) -------------------------
+// Counts every meeting in all sections, whatever the parser makes of it
+function countRaw(o) {
+  const c={total:0,active:0};
+  (function walk(x){
+    if (!x||typeof x!=="object") return;
+    if (Array.isArray(x)) { x.forEach(walk); return; }
+    for (const k in x) {
+      if (k==="meetings"&&Array.isArray(x[k])) {
+        x[k].forEach(function(m){ c.total++; if (!(m.cancelled||m.isCancelled)) c.active++; });
+      } else walk(x[k]);
+    }
+  })(o);
+  return c;
+}
+// Ask the UN Journal API directly. Returns the data, or null if anything is off.
+async function askApi(dateStr) {
+  const u="https://journal-api.un.org/api/v2/meetings/all/"+dateStr;
+  try {
+    const res=await fetch(u,{headers:{"Accept":"application/json"},signal:AbortSignal.timeout(20000)});
+    const text=await res.text();
+    console.log("API check "+u+" -> "+res.status+" ("+text.length+"b)");
+    if (!res.ok) return null;
+    const o=JSON.parse(text);
+    return (o&&o.officialMeetings)?{data:o,url:u}:null;
+  } catch(e) { console.log("API check failed: "+e.message); return null; }
+}
+function alreadyHaveMeetings(dateStr) {
+  try {
+    const j=JSON.parse(readFileSync("public/journal.json","utf8"));
+    return j.date===dateStr&&(j.meetings||[]).length>0;
+  } catch(e) { return false; }
+}
+
 // -- Main -------------------------------------------------------------
 async function main() {
   const dateStr=todayInNewYork();
@@ -495,6 +529,18 @@ async function main() {
       apiCalls.slice(0,60).forEach(function(c){ console.log("  "+c); });
     }
 
+    // Nothing found, or an empty day: check with the API itself
+    let confirmedEmpty=false;
+    if (!journalData||countRaw(journalData).active===0) {
+      const check=await askApi(dateStr);
+      if (check) {
+        journalData=check.data; journalUrl=check.url;
+        const c=countRaw(check.data);
+        // Never wipe out meetings already saved today unless they were cancelled
+        confirmedEmpty=c.active===0&&(c.total>0||!alreadyHaveMeetings(dateStr));
+      }
+    }
+
     // Navigate to main organ meeting pages (SC + GA) to capture agenda
     if (journalData) {
       const sg=(journalData.officialMeetings||{}).specialGroups||[];
@@ -550,11 +596,11 @@ async function main() {
         return {room:name,meetings:ms.map(function(m){return {time:m.time,title:m.title,agenda:m.agenda||[],id:m.id||null,isConsultation:m.isConsultation||false,origOrder:m.origOrder||0};})};
       });
 
-    if (finalTitles.length===0) {
+    if (finalTitles.length===0&&!confirmedEmpty) {
       console.error("FAILED: data found at "+journalUrl+" but 0 meetings parsed. journal.json left unchanged.");
       process.exitCode=1; return;
     }
-    saveResult(dateStr,chambers,finalTitles,"Live from "+journalUrl+" -- "+finalTitles.length+" meetings");
+    saveResult(dateStr,chambers,finalTitles,finalTitles.length===0?"No meetings today":"Live from "+journalUrl+" -- "+finalTitles.length+" meetings");
 
     // Update observances from UN website (weekly on Mondays)
     const today_dow = new Date().toLocaleDateString("en-US",{timeZone:"America/New_York",weekday:"long"});
