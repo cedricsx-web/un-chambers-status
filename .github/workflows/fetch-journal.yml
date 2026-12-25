@@ -46,14 +46,29 @@ jobs:
             echo "Already have today, skipping"; echo "go=no" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Setup Node
+      # Asks the UN Journal directly, no browser: takes a few seconds
+      - name: Quick fetch
         if: steps.gate.outputs.go == 'yes'
+        id: quick
+        env:
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+        run: |
+          if node scripts/fetch-journal.cjs --quick; then
+            echo "slow=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "Quick fetch failed, using the browser"
+            echo "slow=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Setup Node
+        if: steps.quick.outputs.slow == 'yes'
         uses: actions/setup-node@v4
         with:
           node-version: 24
 
       - name: Cache Puppeteer browser
-        if: steps.gate.outputs.go == 'yes'
+        if: steps.quick.outputs.slow == 'yes'
         id: puppeteer-cache
         uses: actions/cache@v4
         with:
@@ -61,7 +76,7 @@ jobs:
           key: puppeteer-chrome-linux-v1
 
       - name: Install Puppeteer and browser
-        if: steps.gate.outputs.go == 'yes'
+        if: steps.quick.outputs.slow == 'yes'
         run: |
           npm install puppeteer --no-save
           if [ "${{ steps.puppeteer-cache.outputs.cache-hit }}" != "true" ]; then
@@ -69,7 +84,7 @@ jobs:
           fi
 
       - name: Fetch UN Journal and Topics (RSS)
-        if: steps.gate.outputs.go == 'yes'
+        if: steps.quick.outputs.slow == 'yes'
         env:
           VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
