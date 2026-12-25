@@ -4,7 +4,6 @@
 // Zero Claude API calls.
 
 const { writeFileSync, mkdirSync, readFileSync } = require("fs");
-const puppeteer = require("puppeteer");
 const https = require("https");
 
 const SB_URL = process.env.VITE_SUPABASE_URL || "";
@@ -431,6 +430,57 @@ function alreadyHaveMeetings(dateStr) {
   } catch(e) { return false; }
 }
 
+// Parse, save journal.json, then update topics. Sets exitCode 1 on failure.
+async function finish(dateStr,journalData,journalUrl,agendaById,confirmedEmpty) {
+  const result=parseJournalData(journalData,agendaById);
+  const chamberMap=result.chamberMap;
+
+  console.log("Chambers:");
+  ["General Assembly Hall","Security Council","Trusteeship Council","Economic and Social Council"].forEach(function(c){
+    const ms=chamberMap[c]||[];
+    if (ms.length>0) ms.forEach(function(m){console.log("  "+c+": "+m.time+" -- "+m.title);});
+    else console.log("  "+c+": none");
+  });
+
+  const seen={}, titles=[];
+  result.allMeetings.forEach(function(m){
+    if (m.title&&m.title.length>3&&!seen[m.title]){seen[m.title]=true;titles.push(m.title);}
+  });
+  const finalTitles=titles.slice(0,30);
+  console.log("Total meetings: "+finalTitles.length);
+
+  const chambers=["General Assembly Hall","Security Council","Trusteeship Council","Economic and Social Council"]
+    .map(function(name){
+      const ms=chamberMap[name]||[];
+      return {room:name,meetings:ms.map(function(m){return {time:m.time,title:m.title,agenda:m.agenda||[],id:m.id||null,isConsultation:m.isConsultation||false,origOrder:m.origOrder||0};})};
+    });
+
+  if (finalTitles.length===0&&!confirmedEmpty) {
+    console.error("FAILED: data found at "+journalUrl+" but 0 meetings parsed. journal.json left unchanged.");
+    process.exitCode=1; return;
+  }
+  saveResult(dateStr,chambers,finalTitles,finalTitles.length===0?"No meetings today":"Live from "+journalUrl+" -- "+finalTitles.length+" meetings");
+
+  // Update observances from UN website (weekly on Mondays)
+  const today_dow = new Date().toLocaleDateString("en-US",{timeZone:"America/New_York",weekday:"long"});
+  if(today_dow==="Monday") {
+    try {
+      const obs = await scrapeObservances();
+      if(obs.length>0) await updateObservancesInSupabase(obs);
+    } catch(e){ console.log("Observances update failed:",e.message); }
+  }
+
+  // Generate topics from RSS (no API cost)
+  try {
+    const topics=await generateTopicsFromRss(finalTitles,dateStr);
+    if (topics&&topics.length>0) {
+      await saveTopicsToSupabase(dateStr,topics);
+      console.log("Topics saved from RSS: "+topics.length);
+      topics.forEach(function(t){console.log("  - "+t.title);});
+    }
+  } catch(e) { console.log("RSS topics failed: "+e.message); }
+}
+
 // -- Main -------------------------------------------------------------
 async function main() {
   const dateStr=todayInNewYork();
@@ -438,6 +488,20 @@ async function main() {
   console.log("NY date: "+dateStr+" ("+dow+")");
   if (dow==="Saturday"||dow==="Sunday") { saveResult(dateStr,emptyChambers(),[],"Weekend -- no meetings"); return; }
 
+  // Quick way: no browser, just the API. The workflow runs this first and
+  // only falls back to the slow browser way below if it fails.
+  if (process.argv.includes("--quick")) {
+    try {
+      const got=await askApi(dateStr);
+      if (!got) { console.error("Quick fetch failed"); process.exitCode=1; return; }
+      const c=countRaw(got.data);
+      const empty=c.active===0&&(c.total>0||!alreadyHaveMeetings(dateStr));
+      await finish(dateStr,got.data,got.url,{},empty);
+    } catch(e) { console.error("Quick fetch failed: "+e.message); process.exitCode=1; }
+    return;
+  }
+
+  const puppeteer=require("puppeteer");
   const url="https://journal.un.org/en/new-york/all/"+dateStr;
   console.log("Opening: "+url);
   let browser;
@@ -573,53 +637,7 @@ async function main() {
       process.exitCode=1; return;
     }
 
-    const result=parseJournalData(journalData,agendaById);
-    const chamberMap=result.chamberMap;
-
-    console.log("Chambers:");
-    ["General Assembly Hall","Security Council","Trusteeship Council","Economic and Social Council"].forEach(function(c){
-      const ms=chamberMap[c]||[];
-      if (ms.length>0) ms.forEach(function(m){console.log("  "+c+": "+m.time+" -- "+m.title);});
-      else console.log("  "+c+": none");
-    });
-
-    const seen={}, titles=[];
-    result.allMeetings.forEach(function(m){
-      if (m.title&&m.title.length>3&&!seen[m.title]){seen[m.title]=true;titles.push(m.title);}
-    });
-    const finalTitles=titles.slice(0,30);
-    console.log("Total meetings: "+finalTitles.length);
-
-    const chambers=["General Assembly Hall","Security Council","Trusteeship Council","Economic and Social Council"]
-      .map(function(name){
-        const ms=chamberMap[name]||[];
-        return {room:name,meetings:ms.map(function(m){return {time:m.time,title:m.title,agenda:m.agenda||[],id:m.id||null,isConsultation:m.isConsultation||false,origOrder:m.origOrder||0};})};
-      });
-
-    if (finalTitles.length===0&&!confirmedEmpty) {
-      console.error("FAILED: data found at "+journalUrl+" but 0 meetings parsed. journal.json left unchanged.");
-      process.exitCode=1; return;
-    }
-    saveResult(dateStr,chambers,finalTitles,finalTitles.length===0?"No meetings today":"Live from "+journalUrl+" -- "+finalTitles.length+" meetings");
-
-    // Update observances from UN website (weekly on Mondays)
-    const today_dow = new Date().toLocaleDateString("en-US",{timeZone:"America/New_York",weekday:"long"});
-    if(today_dow==="Monday") {
-      try {
-        const obs = await scrapeObservances();
-        if(obs.length>0) await updateObservancesInSupabase(obs);
-      } catch(e){ console.log("Observances update failed:",e.message); }
-    }
-
-    // Generate topics from RSS (no API cost)
-    try {
-      const topics=await generateTopicsFromRss(finalTitles,dateStr);
-      if (topics&&topics.length>0) {
-        await saveTopicsToSupabase(dateStr,topics);
-        console.log("Topics saved from RSS: "+topics.length);
-        topics.forEach(function(t){console.log("  - "+t.title);});
-      }
-    } catch(e) { console.log("RSS topics failed: "+e.message); }
+    await finish(dateStr,journalData,journalUrl,agendaById,confirmedEmpty);
 
   } catch(err) {
     if (browser){try{await browser.close();}catch(e){}}
@@ -628,4 +646,8 @@ async function main() {
   }
 }
 
-main();
+// Exit at once: leftover news connections kept the script alive for 15 seconds
+main().then(
+  function(){ process.exit(process.exitCode||0); },
+  function(e){ console.error("FAILED: "+e.message); process.exit(1); }
+);
