@@ -395,6 +395,7 @@ export default function App() {
   const [loadingMsg,setLoadingMsg]=useState("Fetching UN Journal");
   const fetchedRef=useRef(false);
   const lastAutoRef=useRef(0);
+  const triggeringRef=useRef(false);
   const [showAddForm,setShowAddForm]=useState(false);
   const [extraMeetings,setExtraMeetings]=useState([]);
   const [deletedExtraIds,setDeletedExtraIds]=useState([]);
@@ -527,43 +528,42 @@ export default function App() {
   }
   async function triggerFetchWorkflow(){
     if(!GH_TOKEN){setTriggerMsg("No GitHub token configured");setTimeout(function(){setTriggerMsg("");},3000);return;}
+    if(triggeringRef.current)return;
+    triggeringRef.current=true;
     setTriggering(true);
-    setTriggerMsg("Triggering fetch...");
+    setTriggerMsg("Starting fetch...");
+    let endMsg="";
     try{
+      // Remember the current version so we know when a newer one arrives
+      const before=await fetchLiveJournal().catch(function(){return null;});
       const res=await fetch("https://api.github.com/repos/cedricsx-web/un-chambers-status/actions/workflows/fetch-journal.yml/dispatches",{
         method:"POST",
         headers:{"Accept":"application/vnd.github+json","Authorization":"Bearer "+GH_TOKEN,"X-GitHub-Api-Version":"2022-11-28","Content-Type":"application/json"},
         body:JSON.stringify({ref:"main"}),
       });
       if(res.status===204){
-        setTriggerMsg("Fetching... checking for updates");
-        // Poll for fresh data every 30s for up to 4 minutes
-        let attempts=0;
-        const poll=setInterval(async function(){
-          attempts++;
-          setTriggerMsg("Checking for updates... ("+(attempts*30)+"s)");
-          try{
-            const RAW="https://raw.githubusercontent.com/cedricsx-web/un-chambers-status/main/public/journal.json";
-            const jr=await fetch(RAW+"?t="+Date.now());
-            if(jr.ok){
-              const jd=await jr.json();
-              if(jd.date===todayNY()&&jd.meetings){
-                clearInterval(poll);
-                setTriggerMsg("Updated! Reloading...");
-                setData({chambers:jd.chambers||[],meetings:jd.meetings||[],date:jd.date,fetched_at:jd.fetched_at});
-                setJournalSource("live");
-                setTimeout(function(){setTriggerMsg("");},3000);
-              }
-            }
-          }catch(e){}
-          if(attempts>=8){clearInterval(poll);setTriggerMsg("Done - tap Load if data not updated yet");setTimeout(function(){setTriggerMsg("");},5000);}
-        },30000);
+        // Check every 4 seconds, for up to 3 minutes
+        const start=Date.now();
+        endMsg="Still fetching - it will update by itself";
+        while(Date.now()-start<180000){
+          await new Promise(function(ok){setTimeout(ok,4000);});
+          setTriggerMsg("Fetching... ("+Math.round((Date.now()-start)/1000)+"s)");
+          const jd=await fetchLiveJournal().catch(function(){return null;});
+          if(jd&&jd.date===todayNY()&&(!before||jd.fetched_at!==before.fetched_at)){
+            setData(jd);
+            setJournalSource("live");
+            endMsg="Updated!";
+            break;
+          }
+        }
       } else {
         const err=await res.json().catch(function(){return {};});
-        setTriggerMsg("Error: "+(err.message||res.status));
-        setTimeout(function(){setTriggerMsg("");},5000);
+        endMsg="Error: "+(err.message||res.status);
       }
-    }catch(e){setTriggerMsg("Error: "+e.message);setTimeout(function(){setTriggerMsg("");},5000);}
+    }catch(e){endMsg="Error: "+e.message;}
+    setTriggerMsg(endMsg);
+    setTimeout(function(){setTriggerMsg("");},4000);
+    triggeringRef.current=false;
     setTriggering(false);
   }
   async function fetchObservances(){
@@ -805,12 +805,23 @@ export default function App() {
   }
 
   async function fetchLiveJournal(){
-    // Fetch directly from GitHub raw content - always latest committed version
-    // bypasses Vite build so no redeploy needed after fetch workflow runs
-    const RAW="https://raw.githubusercontent.com/cedricsx-web/un-chambers-status/main/public/journal.json";
-    const res=await fetch(RAW+"?t="+Date.now());
-    if(!res.ok)throw new Error("journal.json not found ("+res.status+")");
-    const json=await res.json();
+    // The GitHub API gives the newest version at once. The raw link can lag
+    // up to 5 minutes, so it is only the backup.
+    let json=null;
+    if(GH_TOKEN){
+      try{
+        const r=await fetch("https://api.github.com/repos/cedricsx-web/un-chambers-status/contents/public/journal.json?ref=main",{
+          headers:{"Accept":"application/vnd.github.raw+json","Authorization":"Bearer "+GH_TOKEN},cache:"no-store"
+        });
+        if(r.ok)json=await r.json();
+      }catch(e){console.warn("GitHub API read failed:",e.message);}
+    }
+    if(!json){
+      const RAW="https://raw.githubusercontent.com/cedricsx-web/un-chambers-status/main/public/journal.json";
+      const res=await fetch(RAW+"?t="+Date.now(),{cache:"no-store"});
+      if(!res.ok)throw new Error("journal.json not found ("+res.status+")");
+      json=await res.json();
+    }
     if(!json.meetings)throw new Error("journal.json has no meetings list");
     return {chambers:json.chambers||[],meetings:json.meetings||[],date:json.date||null,fetched_at:json.fetched_at||null};
   }
