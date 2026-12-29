@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-28",
-  "fetched_at": "2026-12-28T14:05:57.341Z",
-  "ny_date": "2026-12-28",
+  "date": "2026-12-29",
+  "fetched_at": "2026-12-29T13:27:19.977Z",
+  "ny_date": "2026-12-29",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-28 -- 2 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-29 -- 1 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
@@ -13,10 +13,10 @@
       "room": "Security Council",
       "meetings": [
         {
-          "time": "3:00 PM",
-          "title": "Security Council -- 10312th meeting",
+          "time": "10:00 AM",
+          "title": "Security Council -- 10314th meeting",
           "agenda": [],
-          "id": "01a2bc93-55ea-790a-ba0b-fd94fe70e388",
+          "id": "01a2be61-684b-7f12-a61b-a0c754672a0a",
           "isConsultation": false,
           "origOrder": 0
         }
@@ -32,7 +32,6 @@
     }
   ],
   "meetings": [
-    "Security Council -- 10312th meeting",
-    "Working Group on Children and Armed Conflict -- Formal meeting"
+    "Security Council -- 10314th meeting"
   ]
 }
