@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-29",
-  "fetched_at": "2026-12-29T13:27:19.977Z",
-  "ny_date": "2026-12-29",
+  "date": "2026-12-30",
+  "fetched_at": "2026-12-30T12:44:39.925Z",
+  "ny_date": "2026-12-30",
   "source": "journal-api.un.org",
-  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-29 -- 1 meetings",
+  "note": "Live from https://journal-api.un.org/api/v2/meetings/all/2026-12-30 -- 2 meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
-      "meetings": []
-    },
-    {
-      "room": "Security Council",
       "meetings": [
         {
-          "time": "10:00 AM",
-          "title": "Security Council -- 10314th meeting",
+          "time": "5:00 PM",
+          "title": "General Assembly, Eighty-first session -- 54th plenary meeting (resumed)",
           "agenda": [],
-          "id": "01a2be61-684b-7f12-a61b-a0c754672a0a",
+          "id": "01a2c2cc-5808-73b4-a249-520bb50571fa",
           "isConsultation": false,
           "origOrder": 0
         }
       ]
+    },
+    {
+      "room": "Security Council",
+      "meetings": []
     },
     {
       "room": "Trusteeship Council",
@@ -32,6 +32,7 @@
     }
   ],
   "meetings": [
-    "Security Council -- 10314th meeting"
+    "General Assembly, Eighty-first session -- 54th plenary meeting (resumed)",
+    "Fifth Committee, Eighty-first session -- 15th plenary meeting (resumed)"
   ]
 }
