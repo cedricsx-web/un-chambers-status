@@ -1,9 +1,9 @@
 {
-  "date": "2027-01-01",
-  "fetched_at": "2027-01-01T13:33:09.235Z",
-  "ny_date": "2027-01-01",
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T12:05:11.888Z",
+  "ny_date": "2027-01-02",
   "source": "journal-api.un.org",
-  "note": "No meetings today",
+  "note": "Weekend -- no meetings",
   "chambers": [
     {
       "room": "General Assembly Hall",
